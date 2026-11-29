@@ -425,11 +425,11 @@
             "id": 21910366,
             "language": "Swift",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-25T18:03:13Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-28T13:41:52Z",
+            "open_issues": 6,
             "owner": "Marginal",
             "repo": "QuickLookVideo",
-            "stars": 3677,
+            "stars": 3676,
             "topics": [
               "av1",
               "avi",
@@ -1942,7 +1942,7 @@
             "open_issues": 36,
             "owner": "sbarex",
             "repo": "QLMarkdown",
-            "stars": 3803,
+            "stars": 3805,
             "topics": [
               "markdown-viewer",
               "quicklook-extension",
@@ -2078,7 +2078,7 @@
             "open_issues": 13,
             "owner": "insidegui",
             "repo": "AssetCatalogTinkerer",
-            "stars": 2898,
+            "stars": 2900,
             "topics": [
               "asset-catalog",
               "developer-tools",
@@ -2233,7 +2233,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:17:27.862Z",
+    "last_updated": "2026-11-29T10:16:25.116Z",
     "original_repository_info": {
       "archived": false,
       "description": "QuickLook plugins and packages",
