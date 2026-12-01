@@ -134,7 +134,7 @@
             "open_issues": 5,
             "owner": "ealeksandrov",
             "repo": "ProvisionQL",
-            "stars": 2473,
+            "stars": 2475,
             "topics": [
               "ios",
               "ios-dev",
@@ -425,11 +425,11 @@
             "id": 21910366,
             "language": "Swift",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T13:41:52Z",
+            "last_commit": "2026-11-30T23:02:50Z",
             "open_issues": 8,
             "owner": "Marginal",
             "repo": "QuickLookVideo",
-            "stars": 3678,
+            "stars": 3679,
             "topics": [
               "av1",
               "avi",
@@ -1915,7 +1915,7 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-09-16T15:18:43Z",
-            "open_issues": 76,
+            "open_issues": 72,
             "owner": "sbarex",
             "repo": "SourceCodeSyntaxHighlight",
             "stars": 4359,
@@ -1942,7 +1942,7 @@
             "open_issues": 36,
             "owner": "sbarex",
             "repo": "QLMarkdown",
-            "stars": 3806,
+            "stars": 3809,
             "topics": [
               "markdown-viewer",
               "quicklook-extension",
@@ -2078,7 +2078,7 @@
             "open_issues": 13,
             "owner": "insidegui",
             "repo": "AssetCatalogTinkerer",
-            "stars": 2901,
+            "stars": 2903,
             "topics": [
               "asset-catalog",
               "developer-tools",
@@ -2233,7 +2233,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:29:21.707Z",
+    "last_updated": "2026-12-01T19:08:39.552Z",
     "original_repository_info": {
       "archived": false,
       "description": "QuickLook plugins and packages",
